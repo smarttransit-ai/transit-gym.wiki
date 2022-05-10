@@ -1,3 +1,13 @@
+Source location:
+```
+transit-gym
+└───delay_debugging
+    └───bus_stop
+        │ jupyter notebooks
+```
+
+/delay_debugging/bus_stop
+
 # Data collection and preprocessing
 
 ## Real world
