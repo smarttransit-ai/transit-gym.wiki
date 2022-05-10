@@ -6,8 +6,6 @@ transit-gym
         │ jupyter notebooks
 ```
 
-/delay_debugging/bus_stop
-
 # Data collection and preprocessing
 
 ## Real world
