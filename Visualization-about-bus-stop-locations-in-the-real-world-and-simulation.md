@@ -43,5 +43,6 @@ For each bus_stop_id:
 By plotly.express
 
 Output:
-
+Overlapping of two red and blue points express a perfectly correct position
+![Example output](https://github.com/smarttransit-ai/transit-gym/blob/master/delay_debugging/bus_stop/bus-stop-visualization.png)
 
