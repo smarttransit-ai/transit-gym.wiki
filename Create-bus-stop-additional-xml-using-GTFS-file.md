@@ -1,4 +1,6 @@
-### Step 1: Unzip GTFS file to access the stops information:
+### Step 1: Download and Unzip GTFS file to access the stops information:
+Download the GTFS file from [20220111.zip](https://github.com/smarttransit-ai/transit-gym/tree/master/manual_files/data), unzip, and  and put into folder Create_bus_stop_additional_xml.  
+
 `$ sudo apt install unzip`
 
 `$ unzip 20220111.zip`
